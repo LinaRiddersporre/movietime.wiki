@@ -1,3 +1,3 @@
 Welcome to the movietime wiki!
 
-En hemsida med recensioner på fem olika filmer.
+Vi arbetar med endast klasser, inte ID.
